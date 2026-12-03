@@ -22,6 +22,14 @@ Data Analyst with a Bachelor's degree in Accounting and hands-on training in Pyt
 - Apply Python (Pandas) and SQL (joins, CTEs, stored procedures, views) for data cleaning, EDA, and database design.
 - Build interactive dashboards in Tableau and Power BI using Power Query, data modeling, and DAX.
 
+### micro1
+**Human Data Contributor (AI Training)** — Remote (Contract)  
+**November 2026**
+
+- Contributed to a remote AI training data project supporting the development and evaluation of AI systems.
+- Followed detailed technical guidelines with strong attention to detail, keeping work accurate and consistent.
+- Managed time and deadlines independently to deliver work that met project quality standards.
+
 ### Commercial International Bank (CIB), Summer Internship Program
 **Online Internship** — Alexandria, Egypt (Remote)  
 **September 2024 – November 2024**
@@ -67,7 +75,7 @@ https://github.com/bshni/Mini-Project-001-Superstore-retail-analytics-project
 - **Data Visualization and BI:** Power BI (Power Query, DAX, data modeling), Tableau, Matplotlib, dashboard design, KPIs
 - **Databases and Data Engineering:** SQL, SQL Server, T-SQL, CTEs, stored procedures, views, data warehousing, ETL
 - **Tools:** Microsoft Excel, Microsoft 365, Google Sheets, Git, GitHub, Jupyter Notebook
-- **Business and AI:** Accounting, financial reporting, data governance, prompt engineering
+- **Business and AI:** Accounting, financial reporting, data governance, prompt engineering, AI training data collection
 
 ## Certifications
 
