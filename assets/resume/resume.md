@@ -26,7 +26,7 @@ Data Analyst with a Bachelor's degree in Accounting and hands-on training in Pyt
 **Human Data Contributor (AI Training)** — Remote (Contract)  
 **November 2026**
 
-- Contributed to a remote AI training data project supporting the development and evaluation of AI systems.
+- Completed a paid, remote AI training data contract supporting the development and evaluation of AI systems.
 - Followed detailed technical guidelines with strong attention to detail, keeping work accurate and consistent.
 - Managed time and deadlines independently to deliver work that met project quality standards.
 
