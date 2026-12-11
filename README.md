@@ -1,6 +1,6 @@
 # Mohamed Ahmed Rashed Atia — Data Analyst Portfolio
 
-Personal portfolio website and resume for Mohamed Ahmed Rashed Atia, a Data Analyst based in Alexandria, Egypt.
+Personal portfolio website and resume for Mohamed Ahmed Rashed Atia, a Data Analyst based in Alexandria, Egypt, and a graduate of the Digital Egypt Pioneers Initiative (DEPI), Round 5, Professional Data Analyst track.
 
 ## About
 
@@ -11,8 +11,15 @@ This portfolio presents practical work in:
 - Microsoft Power BI and Tableau dashboards
 - Data cleaning, exploratory data analysis, and KPI reporting
 - Accounting and financial reporting
+- AI training data and Arabic transcription review (Appen Experts, micro1)
 
 ## Featured Projects
+
+### CareLens: Hospital Discharge Analytics (DEPI Capstone)
+
+A five-person team project that turned ~8.8M New York State hospital discharge records (2018–2021) into a SQL Server data warehouse, a one-command incremental ETL pipeline, and a 10-page Power BI report. I built the pipeline, wrote the documentation, and designed two dashboard pages.
+
+- [View the project on GitHub](https://github.com/bshni/Carelens)
 
 ### Superstore Retail Analytics
 
